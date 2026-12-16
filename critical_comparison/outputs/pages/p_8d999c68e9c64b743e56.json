@@ -1,0 +1,2159 @@
+{
+  "schema_version": "1.0",
+  "page_id": "p_8d999c68e9c64b743e56",
+  "filename": "1797258376040.jpg",
+  "image": "originals/d24bd41617f6c05c3ee3aa50005815c180a6c3f1fdd32176335a9024ee5b2e7e.jpg",
+  "sha256": "d24bd41617f6c05c3ee3aa50005815c180a6c3f1fdd32176335a9024ee5b2e7e",
+  "width": 900,
+  "height": 1280,
+  "printed_page_number": "3",
+  "status": "complete",
+  "blank": "nonblank",
+  "text_blocks": [
+    {
+      "id": "b1",
+      "bbox": [
+        785,
+        109,
+        795,
+        121
+      ],
+      "review": true,
+      "type": "page_number",
+      "text": "3",
+      "normalized": "3",
+      "line_ids": [
+        "l40"
+      ],
+      "order": 1,
+      "reason": "isolated margin numeral",
+      "layout_ids": [
+        "r1"
+      ],
+      "normalization_notes": []
+    },
+    {
+      "id": "b2",
+      "bbox": [
+        172,
+        447,
+        197,
+        463
+      ],
+      "review": true,
+      "type": "figure_reference",
+      "text": "116",
+      "normalized": "116",
+      "line_ids": [
+        "l38"
+      ],
+      "order": 2,
+      "reason": "matched drawing reference",
+      "layout_ids": [
+        "r1"
+      ],
+      "normalization_notes": []
+    },
+    {
+      "id": "b3",
+      "bbox": [
+        500,
+        453,
+        519,
+        464
+      ],
+      "review": true,
+      "type": "figure_reference",
+      "text": "117",
+      "normalized": "117",
+      "line_ids": [
+        "l41"
+      ],
+      "order": 3,
+      "reason": "matched drawing reference",
+      "layout_ids": [
+        "r1"
+      ],
+      "normalization_notes": []
+    },
+    {
+      "id": "b4",
+      "bbox": [
+        721,
+        454,
+        743,
+        467
+      ],
+      "review": true,
+      "type": "figure_reference",
+      "text": "118",
+      "normalized": "118",
+      "line_ids": [
+        "l39"
+      ],
+      "order": 4,
+      "reason": "matched drawing reference",
+      "layout_ids": [
+        "r1"
+      ],
+      "normalization_notes": []
+    },
+    {
+      "id": "b5",
+      "bbox": [
+        187,
+        842,
+        212,
+        860
+      ],
+      "review": true,
+      "type": "figure_reference",
+      "text": "119",
+      "normalized": "119",
+      "line_ids": [
+        "l36"
+      ],
+      "order": 5,
+      "reason": "matched drawing reference",
+      "layout_ids": [
+        "r1"
+      ],
+      "normalization_notes": []
+    },
+    {
+      "id": "b6",
+      "bbox": [
+        573,
+        848,
+        597,
+        865
+      ],
+      "review": true,
+      "type": "figure_reference",
+      "text": "120",
+      "normalized": "120",
+      "line_ids": [
+        "l37"
+      ],
+      "order": 6,
+      "reason": "matched drawing reference",
+      "layout_ids": [
+        "r1"
+      ],
+      "normalization_notes": []
+    },
+    {
+      "id": "b7",
+      "bbox": [
+        67,
+        858,
+        93,
+        875
+      ],
+      "review": true,
+      "type": "heading",
+      "text": "No.",
+      "normalized": "No.",
+      "line_ids": [
+        "l33"
+      ],
+      "order": 7,
+      "reason": "item column header",
+      "layout_ids": [
+        "r1"
+      ],
+      "normalization_notes": []
+    },
+    {
+      "id": "b8",
+      "bbox": [
+        62,
+        875,
+        749,
+        904
+      ],
+      "review": true,
+      "type": "catalog_identifier",
+      "text": "116t. Air Pump, with lever handle, frame of solid mahogany, highly polished, 31x19 in., brass cylinders 12x4 in.",
+      "normalized": "116t. Air Pump, with lever handle, frame of solid mahogany, highly polished, 31x19 in., brass cylinders 12x4 in.",
+      "line_ids": [
+        "l2"
+      ],
+      "order": 8,
+      "reason": "catalog row e1",
+      "layout_ids": [
+        "r1"
+      ],
+      "normalization_notes": []
+    },
+    {
+      "id": "b9",
+      "bbox": [
+        205,
+        894,
+        750,
+        932
+      ],
+      "review": true,
+      "type": "catalog_description",
+      "text": "brass tubes and stopcock, heavy brass plate 12 in. dia., the plate is elevated 43 in. from the\nfloor.",
+      "normalized": "brass tubes and stopcock, heavy brass plate 12 in. dia., the plate is elevated 43 in. from the\nfloor.",
+      "line_ids": [
+        "l8",
+        "l24"
+      ],
+      "order": 9,
+      "reason": "catalog row e1",
+      "layout_ids": [
+        "r1"
+      ],
+      "normalization_notes": []
+    },
+    {
+      "id": "b10",
+      "bbox": [
+        727,
+        920,
+        810,
+        940
+      ],
+      "review": true,
+      "type": "price",
+      "text": "...$125.00",
+      "normalized": "...$125.00",
+      "line_ids": [
+        "l20"
+      ],
+      "order": 10,
+      "reason": "catalog row e1",
+      "layout_ids": [
+        "r1"
+      ],
+      "normalization_notes": []
+    },
+    {
+      "id": "b11",
+      "bbox": [
+        65,
+        932,
+        100,
+        950
+      ],
+      "review": true,
+      "type": "catalog_identifier",
+      "text": "116a.",
+      "normalized": "116a.",
+      "line_ids": [
+        "l31"
+      ],
+      "order": 11,
+      "reason": "catalog row e2",
+      "layout_ids": [
+        "r1"
+      ],
+      "normalization_notes": []
+    },
+    {
+      "id": "b12",
+      "bbox": [
+        197,
+        932,
+        473,
+        954
+      ],
+      "review": true,
+      "type": "catalog_description",
+      "text": "Manometer Gauges, for above air pumps",
+      "normalized": "Manometer Gauges, for above air pumps",
+      "line_ids": [
+        "l13"
+      ],
+      "order": 12,
+      "reason": "catalog row e2",
+      "layout_ids": [
+        "r1"
+      ],
+      "normalization_notes": []
+    },
+    {
+      "id": "b13",
+      "bbox": [
+        768,
+        936,
+        811,
+        960
+      ],
+      "review": true,
+      "type": "price",
+      "text": "5.00",
+      "normalized": "5.00",
+      "line_ids": [
+        "l30"
+      ],
+      "order": 13,
+      "reason": "catalog row e2",
+      "layout_ids": [
+        "r1"
+      ],
+      "normalization_notes": []
+    },
+    {
+      "id": "b14",
+      "bbox": [
+        63,
+        949,
+        751,
+        974
+      ],
+      "review": true,
+      "type": "catalog_identifier",
+      "text": "117t. Air Pump, Rotatory, for compressing and exhausting gases. The construction of the pump is such that a",
+      "normalized": "117t. Air Pump, Rotatory, for compressing and exhausting gases. The construction of the pump is such that a",
+      "line_ids": [
+        "l1"
+      ],
+      "order": 14,
+      "reason": "catalog row e3",
+      "layout_ids": [
+        "r1"
+      ],
+      "normalization_notes": []
+    },
+    {
+      "id": "b15",
+      "bbox": [
+        205,
+        966,
+        752,
+        1026
+      ],
+      "review": true,
+      "type": "catalog_description",
+      "text": "pressure of 100 lbs. to the square inch can be obtained with comparatively little effort. Height\nof the pump from floor to top of wheel 40 in., size of base 14x14 in., dia. of wheel 20 in., dia. of\nchamber 6 1/2x2 in. stroke. Weight of pump 90 lbs.",
+      "normalized": "pressure of 100 lbs. to the square inch can be obtained with comparatively little effort. Height\nof the pump from floor to top of wheel 40 in., size of base 14x14 in., dia. of wheel 20 in., dia. of\nchamber 6 1/2x2 in. stroke. Weight of pump 90 lbs.",
+      "line_ids": [
+        "l6",
+        "l7",
+        "l14"
+      ],
+      "order": 15,
+      "reason": "catalog row e3",
+      "layout_ids": [
+        "r1"
+      ],
+      "normalization_notes": []
+    },
+    {
+      "id": "b16",
+      "bbox": [
+        758,
+        1008,
+        810,
+        1032
+      ],
+      "review": true,
+      "type": "price",
+      "text": "35.00",
+      "normalized": "35.00",
+      "line_ids": [
+        "l26"
+      ],
+      "order": 16,
+      "reason": "catalog row e3",
+      "layout_ids": [
+        "r1"
+      ],
+      "normalization_notes": []
+    },
+    {
+      "id": "b17",
+      "bbox": [
+        64,
+        1021,
+        97,
+        1038
+      ],
+      "review": true,
+      "type": "catalog_identifier",
+      "text": "118t.",
+      "normalized": "118t.",
+      "line_ids": [
+        "l32"
+      ],
+      "order": 17,
+      "reason": "catalog row e4",
+      "layout_ids": [
+        "r1"
+      ],
+      "normalization_notes": []
+    },
+    {
+      "id": "b18",
+      "bbox": [
+        193,
+        1023,
+        750,
+        1065
+      ],
+      "review": true,
+      "type": "catalog_description",
+      "text": "Rotatory, double wheel. Height of pump from floor to top of wheel 43 1/2 in., size of base\n14x14in., dia. of wheel 20 1/2 in.; dia. of chamber 8x2 in. stroke, Weight of entire pump 150 lbs...",
+      "normalized": "Rotatory, double wheel. Height of pump from floor to top of wheel 43 1/2 in., size of base\n14x14in., dia. of wheel 20 1/2 in.; dia. of chamber 8x2 in. stroke, Weight of entire pump 150 lbs...",
+      "line_ids": [
+        "l3",
+        "l9"
+      ],
+      "order": 18,
+      "reason": "catalog row e4",
+      "layout_ids": [
+        "r1"
+      ],
+      "normalization_notes": []
+    },
+    {
+      "id": "b19",
+      "bbox": [
+        761,
+        1047,
+        809,
+        1067
+      ],
+      "review": true,
+      "type": "price",
+      "text": "50.00",
+      "normalized": "50.00",
+      "line_ids": [
+        "l29"
+      ],
+      "order": 19,
+      "reason": "catalog row e4",
+      "layout_ids": [
+        "r1"
+      ],
+      "normalization_notes": []
+    },
+    {
+      "id": "b20",
+      "bbox": [
+        65,
+        1058,
+        97,
+        1075
+      ],
+      "review": true,
+      "type": "catalog_identifier",
+      "text": "119t.",
+      "normalized": "119t.",
+      "line_ids": [
+        "l34"
+      ],
+      "order": 20,
+      "reason": "catalog row e5",
+      "layout_ids": [
+        "r1"
+      ],
+      "normalization_notes": []
+    },
+    {
+      "id": "b21",
+      "bbox": [
+        194,
+        1061,
+        750,
+        1136
+      ],
+      "review": true,
+      "type": "catalog_description",
+      "text": "with Receiver, for compressed air, No 1. The receiver is 22 in. high and 10 in. in dia., tested\nto 100 lbs. hydraulic pressure, and warranted to stand the maximum pressure of 50 lbs. Air\npump is 21 1/2 in. high. Both are nickel-plated and well finished. Complete, with test-gauge and\n4 feet lined rubber tubing and 4 feet silk covered rubber tubing..",
+      "normalized": "with Receiver, for compressed air, No 1. The receiver is 22 in. high and 10 in. in dia., tested\nto 100 lbs. hydraulic pressure, and warranted to stand the maximum pressure of 50 lbs. Air\npump is 21 1/2 in. high. Both are nickel-plated and well finished. Complete, with test-gauge and\n4 feet lined rubber tubing and 4 feet silk covered rubber tubing..",
+      "line_ids": [
+        "l5",
+        "l10",
+        "l11",
+        "l12"
+      ],
+      "order": 21,
+      "reason": "catalog row e5",
+      "layout_ids": [
+        "r1"
+      ],
+      "normalization_notes": []
+    },
+    {
+      "id": "b22",
+      "bbox": [
+        760,
+        1118,
+        809,
+        1139
+      ],
+      "review": true,
+      "type": "price",
+      "text": "30.00",
+      "normalized": "30.00",
+      "line_ids": [
+        "l27"
+      ],
+      "order": 22,
+      "reason": "catalog row e5",
+      "layout_ids": [
+        "r1"
+      ],
+      "normalization_notes": []
+    },
+    {
+      "id": "b23",
+      "bbox": [
+        65,
+        1129,
+        96,
+        1145
+      ],
+      "review": true,
+      "type": "catalog_identifier",
+      "text": "120t.",
+      "normalized": "120t.",
+      "line_ids": [
+        "l35"
+      ],
+      "order": 23,
+      "reason": "catalog row e6",
+      "layout_ids": [
+        "r1"
+      ],
+      "normalization_notes": []
+    },
+    {
+      "id": "b24",
+      "bbox": [
+        193,
+        1130,
+        748,
+        1170
+      ],
+      "review": true,
+      "type": "catalog_description",
+      "text": "with Receiver, as above, but the receiver having 2 exhaust valves and two pieces of 4 feet\nsilk covered rubber tubing ........",
+      "normalized": "with Receiver, as above, but the receiver having 2 exhaust valves and two pieces of 4 feet\nsilk covered rubber tubing ........",
+      "line_ids": [
+        "l4",
+        "l16"
+      ],
+      "order": 24,
+      "reason": "catalog row e6",
+      "layout_ids": [
+        "r1"
+      ],
+      "normalization_notes": []
+    },
+    {
+      "id": "b25",
+      "bbox": [
+        759,
+        1152,
+        809,
+        1176
+      ],
+      "review": true,
+      "type": "price",
+      "text": "35.00",
+      "normalized": "35.00",
+      "line_ids": [
+        "l25"
+      ],
+      "order": 25,
+      "reason": "catalog row e6",
+      "layout_ids": [
+        "r1"
+      ],
+      "normalization_notes": []
+    }
+  ],
+  "lines": [
+    {
+      "id": "l40",
+      "bbox": [
+        785,
+        109,
+        795,
+        121
+      ],
+      "review": false,
+      "text": "3",
+      "score": 0.999937891960144,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 2
+    },
+    {
+      "id": "l38",
+      "bbox": [
+        172,
+        447,
+        197,
+        463
+      ],
+      "review": false,
+      "text": "116",
+      "score": 0.9999702572822571,
+      "reason": "printed reference aligned with illustration edge",
+      "alternative_count": 3
+    },
+    {
+      "id": "l41",
+      "bbox": [
+        500,
+        453,
+        519,
+        464
+      ],
+      "review": false,
+      "text": "117",
+      "score": 0.9998820424079895,
+      "reason": "printed reference aligned with illustration edge",
+      "alternative_count": 1
+    },
+    {
+      "id": "l39",
+      "bbox": [
+        721,
+        454,
+        743,
+        467
+      ],
+      "review": false,
+      "text": "118",
+      "score": 0.9997889995574951,
+      "reason": "printed reference aligned with illustration edge",
+      "alternative_count": 3
+    },
+    {
+      "id": "l36",
+      "bbox": [
+        187,
+        842,
+        212,
+        860
+      ],
+      "review": false,
+      "text": "119",
+      "score": 0.999887228012085,
+      "reason": "printed reference aligned with illustration edge",
+      "alternative_count": 3
+    },
+    {
+      "id": "l37",
+      "bbox": [
+        573,
+        848,
+        597,
+        865
+      ],
+      "review": false,
+      "text": "120",
+      "score": 0.9999756217002869,
+      "reason": "printed reference aligned with illustration edge",
+      "alternative_count": 3
+    },
+    {
+      "id": "l33",
+      "bbox": [
+        67,
+        858,
+        93,
+        875
+      ],
+      "review": false,
+      "text": "No.",
+      "score": 0.9996342658996582,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 3
+    },
+    {
+      "id": "l2",
+      "bbox": [
+        62,
+        875,
+        749,
+        904
+      ],
+      "review": true,
+      "text": "116t. Air Pump, with lever handle, frame of solid mahogany, highly polished, 31x19 in., brass cylinders 12x4 in.",
+      "score": 0.9737436175346375,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 2
+    },
+    {
+      "id": "l8",
+      "bbox": [
+        205,
+        894,
+        750,
+        921
+      ],
+      "review": false,
+      "text": "brass tubes and stopcock, heavy brass plate 12 in. dia., the plate is elevated 43 in. from the",
+      "score": 0.9897353649139404,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 2
+    },
+    {
+      "id": "l24",
+      "bbox": [
+        208,
+        915,
+        247,
+        932
+      ],
+      "review": true,
+      "text": "floor.",
+      "score": 0.9985992908477783,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 2
+    },
+    {
+      "id": "l20",
+      "bbox": [
+        727,
+        920,
+        810,
+        940
+      ],
+      "review": true,
+      "text": "...$125.00",
+      "score": 0.9306853413581848,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 2
+    },
+    {
+      "id": "l31",
+      "bbox": [
+        65,
+        932,
+        100,
+        950
+      ],
+      "review": false,
+      "text": "116a.",
+      "score": 0.9996577501296997,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 2
+    },
+    {
+      "id": "l13",
+      "bbox": [
+        197,
+        932,
+        473,
+        954
+      ],
+      "review": false,
+      "text": "Manometer Gauges, for above air pumps",
+      "score": 0.9946277737617493,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 2
+    },
+    {
+      "id": "l30",
+      "bbox": [
+        768,
+        936,
+        811,
+        960
+      ],
+      "review": false,
+      "text": "5.00",
+      "score": 0.9989525079727173,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 2
+    },
+    {
+      "id": "l1",
+      "bbox": [
+        63,
+        949,
+        751,
+        974
+      ],
+      "review": false,
+      "text": "117t. Air Pump, Rotatory, for compressing and exhausting gases. The construction of the pump is such that a",
+      "score": 0.9884020090103149,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 2
+    },
+    {
+      "id": "l6",
+      "bbox": [
+        205,
+        966,
+        752,
+        994
+      ],
+      "review": false,
+      "text": "pressure of 100 lbs. to the square inch can be obtained with comparatively little effort. Height",
+      "score": 0.9831954836845398,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 2
+    },
+    {
+      "id": "l7",
+      "bbox": [
+        206,
+        985,
+        750,
+        1010
+      ],
+      "review": true,
+      "text": "of the pump from floor to top of wheel 40 in., size of base 14x14 in., dia. of wheel 20 in., dia. of",
+      "score": 0.9810271263122559,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 2
+    },
+    {
+      "id": "l14",
+      "bbox": [
+        206,
+        1003,
+        482,
+        1026
+      ],
+      "review": true,
+      "text": "chamber 6 1/2x2 in. stroke. Weight of pump 90 lbs.",
+      "score": null,
+      "reason": "regional refinement, original reading in metadata.critical_fields",
+      "alternative_count": 2
+    },
+    {
+      "id": "l26",
+      "bbox": [
+        758,
+        1008,
+        810,
+        1032
+      ],
+      "review": false,
+      "text": "35.00",
+      "score": 0.9998337626457214,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 2
+    },
+    {
+      "id": "l32",
+      "bbox": [
+        64,
+        1021,
+        97,
+        1038
+      ],
+      "review": false,
+      "text": "118t.",
+      "score": 0.9991699457168579,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 2
+    },
+    {
+      "id": "l3",
+      "bbox": [
+        193,
+        1023,
+        749,
+        1046
+      ],
+      "review": true,
+      "text": "Rotatory, double wheel. Height of pump from floor to top of wheel 43 1/2 in., size of base",
+      "score": null,
+      "reason": "regional refinement, original reading in metadata.critical_fields",
+      "alternative_count": 2
+    },
+    {
+      "id": "l9",
+      "bbox": [
+        206,
+        1039,
+        750,
+        1065
+      ],
+      "review": true,
+      "text": "14x14in., dia. of wheel 20 1/2 in.; dia. of chamber 8x2 in. stroke, Weight of entire pump 150 lbs...",
+      "score": null,
+      "reason": "regional refinement, original reading in metadata.critical_fields",
+      "alternative_count": 2
+    },
+    {
+      "id": "l29",
+      "bbox": [
+        761,
+        1047,
+        809,
+        1067
+      ],
+      "review": false,
+      "text": "50.00",
+      "score": 0.9995062947273254,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 2
+    },
+    {
+      "id": "l34",
+      "bbox": [
+        65,
+        1058,
+        97,
+        1075
+      ],
+      "review": false,
+      "text": "119t.",
+      "score": 0.9988565444946289,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 2
+    },
+    {
+      "id": "l5",
+      "bbox": [
+        194,
+        1061,
+        749,
+        1081
+      ],
+      "review": true,
+      "text": "with Receiver, for compressed air, No 1. The receiver is 22 in. high and 10 in. in dia., tested",
+      "score": null,
+      "reason": "regional refinement, original reading in metadata.critical_fields",
+      "alternative_count": 2
+    },
+    {
+      "id": "l10",
+      "bbox": [
+        205,
+        1076,
+        750,
+        1100
+      ],
+      "review": true,
+      "text": "to 100 lbs. hydraulic pressure, and warranted to stand the maximum pressure of 50 lbs. Air",
+      "score": 0.9765352606773376,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 2
+    },
+    {
+      "id": "l11",
+      "bbox": [
+        207,
+        1097,
+        747,
+        1117
+      ],
+      "review": true,
+      "text": "pump is 21 1/2 in. high. Both are nickel-plated and well finished. Complete, with test-gauge and",
+      "score": null,
+      "reason": "regional refinement, original reading in metadata.critical_fields",
+      "alternative_count": 2
+    },
+    {
+      "id": "l12",
+      "bbox": [
+        204,
+        1111,
+        575,
+        1136
+      ],
+      "review": true,
+      "text": "4 feet lined rubber tubing and 4 feet silk covered rubber tubing..",
+      "score": 0.990179717540741,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 2
+    },
+    {
+      "id": "l27",
+      "bbox": [
+        760,
+        1118,
+        809,
+        1139
+      ],
+      "review": false,
+      "text": "30.00",
+      "score": 0.999851405620575,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 2
+    },
+    {
+      "id": "l35",
+      "bbox": [
+        65,
+        1129,
+        96,
+        1145
+      ],
+      "review": false,
+      "text": "120t.",
+      "score": 0.9997447729110718,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 2
+    },
+    {
+      "id": "l4",
+      "bbox": [
+        193,
+        1130,
+        748,
+        1153
+      ],
+      "review": true,
+      "text": "with Receiver, as above, but the receiver having 2 exhaust valves and two pieces of 4 feet",
+      "score": null,
+      "reason": "regional refinement, original reading in metadata.critical_fields",
+      "alternative_count": 2
+    },
+    {
+      "id": "l16",
+      "bbox": [
+        206,
+        1147,
+        424,
+        1170
+      ],
+      "review": true,
+      "text": "silk covered rubber tubing ........",
+      "score": 0.9262787103652954,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 2
+    },
+    {
+      "id": "l25",
+      "bbox": [
+        759,
+        1152,
+        809,
+        1176
+      ],
+      "review": false,
+      "text": "35.00",
+      "score": 0.9996393322944641,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 2
+    }
+  ],
+  "tables": [],
+  "price_lists": [
+    {
+      "id": "pl1",
+      "bbox": [
+        62,
+        875,
+        811,
+        1176
+      ],
+      "review": true,
+      "columns": [
+        "item_number",
+        "description",
+        "price"
+      ],
+      "entry_ids": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "cells": [
+        {
+          "row": 0,
+          "column": 0,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox": [
+            62,
+            875,
+            749,
+            904
+          ],
+          "text": "116t",
+          "line_ids": [
+            "l2"
+          ]
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox": [
+            62,
+            875,
+            750,
+            932
+          ],
+          "text": "Air Pump, with lever handle, frame of solid mahogany, highly polished, 31x19 in., brass cylinders 12x4 in.\nbrass tubes and stopcock, heavy brass plate 12 in. dia., the plate is elevated 43 in. from the\nfloor",
+          "line_ids": [
+            "l2",
+            "l8",
+            "l24"
+          ]
+        },
+        {
+          "row": 0,
+          "column": 2,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox": [
+            727,
+            920,
+            810,
+            940
+          ],
+          "text": "$125.00",
+          "line_ids": [
+            "l20"
+          ]
+        },
+        {
+          "row": 1,
+          "column": 0,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox": [
+            65,
+            932,
+            100,
+            950
+          ],
+          "text": "116a",
+          "line_ids": [
+            "l31"
+          ]
+        },
+        {
+          "row": 1,
+          "column": 1,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox": [
+            197,
+            932,
+            473,
+            954
+          ],
+          "text": "Manometer Gauges, for above air pumps",
+          "line_ids": [
+            "l13"
+          ]
+        },
+        {
+          "row": 1,
+          "column": 2,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox": [
+            768,
+            936,
+            811,
+            960
+          ],
+          "text": "5.00",
+          "line_ids": [
+            "l30"
+          ]
+        },
+        {
+          "row": 2,
+          "column": 0,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox": [
+            63,
+            949,
+            751,
+            974
+          ],
+          "text": "117t",
+          "line_ids": [
+            "l1"
+          ]
+        },
+        {
+          "row": 2,
+          "column": 1,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox": [
+            63,
+            949,
+            752,
+            1026
+          ],
+          "text": "Air Pump, Rotatory, for compressing and exhausting gases. The construction of the pump is such that a\npressure of 100 lbs. to the square inch can be obtained with comparatively little effort. Height\nof the pump from floor to top of wheel 40 in., size of base 14x14 in., dia. of wheel 20 in., dia. of\nchamber 6 1/2x2 in. stroke. Weight of pump 90 lbs.",
+          "line_ids": [
+            "l1",
+            "l6",
+            "l7",
+            "l14"
+          ]
+        },
+        {
+          "row": 2,
+          "column": 2,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox": [
+            758,
+            1008,
+            810,
+            1032
+          ],
+          "text": "35.00",
+          "line_ids": [
+            "l26"
+          ]
+        },
+        {
+          "row": 3,
+          "column": 0,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox": [
+            64,
+            1021,
+            97,
+            1038
+          ],
+          "text": "118t",
+          "line_ids": [
+            "l32"
+          ]
+        },
+        {
+          "row": 3,
+          "column": 1,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox": [
+            193,
+            1023,
+            750,
+            1065
+          ],
+          "text": "Rotatory, double wheel. Height of pump from floor to top of wheel 43 1/2 in., size of base\n14x14in., dia. of wheel 20 1/2 in.; dia. of chamber 8x2 in. stroke, Weight of entire pump 150 lbs",
+          "line_ids": [
+            "l3",
+            "l9"
+          ]
+        },
+        {
+          "row": 3,
+          "column": 2,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox": [
+            761,
+            1047,
+            809,
+            1067
+          ],
+          "text": "50.00",
+          "line_ids": [
+            "l29"
+          ]
+        },
+        {
+          "row": 4,
+          "column": 0,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox": [
+            65,
+            1058,
+            97,
+            1075
+          ],
+          "text": "119t",
+          "line_ids": [
+            "l34"
+          ]
+        },
+        {
+          "row": 4,
+          "column": 1,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox": [
+            194,
+            1061,
+            750,
+            1136
+          ],
+          "text": "with Receiver, for compressed air, No 1. The receiver is 22 in. high and 10 in. in dia., tested\nto 100 lbs. hydraulic pressure, and warranted to stand the maximum pressure of 50 lbs. Air\npump is 21 1/2 in. high. Both are nickel-plated and well finished. Complete, with test-gauge and\n4 feet lined rubber tubing and 4 feet silk covered rubber tubing..",
+          "line_ids": [
+            "l5",
+            "l10",
+            "l11",
+            "l12"
+          ]
+        },
+        {
+          "row": 4,
+          "column": 2,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox": [
+            760,
+            1118,
+            809,
+            1139
+          ],
+          "text": "30.00",
+          "line_ids": [
+            "l27"
+          ]
+        },
+        {
+          "row": 5,
+          "column": 0,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox": [
+            65,
+            1129,
+            96,
+            1145
+          ],
+          "text": "120t",
+          "line_ids": [
+            "l35"
+          ]
+        },
+        {
+          "row": 5,
+          "column": 1,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox": [
+            193,
+            1130,
+            748,
+            1170
+          ],
+          "text": "with Receiver, as above, but the receiver having 2 exhaust valves and two pieces of 4 feet\nsilk covered rubber tubing",
+          "line_ids": [
+            "l4",
+            "l16"
+          ]
+        },
+        {
+          "row": 5,
+          "column": 2,
+          "rowspan": 1,
+          "colspan": 1,
+          "bbox": [
+            759,
+            1152,
+            809,
+            1176
+          ],
+          "text": "35.00",
+          "line_ids": [
+            "l25"
+          ]
+        }
+      ]
+    }
+  ],
+  "catalog_entries": [
+    {
+      "id": "e1",
+      "bbox": [
+        62,
+        875,
+        810,
+        940
+      ],
+      "review": true,
+      "item_number": "116t",
+      "product_name": "Air Pump",
+      "description": "Air Pump, with lever handle, frame of solid mahogany, highly polished, 31x19 in., brass cylinders 12x4 in.\nbrass tubes and stopcock, heavy brass plate 12 in. dia., the plate is elevated 43 in. from the\nfloor",
+      "price": "125.00",
+      "currency": "$",
+      "price_text": "$125.00",
+      "currency_source": "printed",
+      "currency_evidence": [
+        "l20"
+      ],
+      "measurements": [
+        {
+          "text": "31x19 in.",
+          "value": "31x19",
+          "unit": "in",
+          "line_id": "l2",
+          "review": true,
+          "alternatives": [
+            "3119 in.",
+            "31x19 in",
+            "3lx19 in.",
+            "Slx19 in."
+          ]
+        },
+        {
+          "text": "12x4 in.",
+          "value": "12x4",
+          "unit": "in",
+          "line_id": "l2",
+          "review": true,
+          "alternatives": []
+        },
+        {
+          "text": "12 in.",
+          "value": "12",
+          "unit": "in",
+          "line_id": "l8",
+          "review": true,
+          "alternatives": []
+        },
+        {
+          "text": "43 in.",
+          "value": "43",
+          "unit": "in",
+          "line_id": "l8",
+          "review": true,
+          "alternatives": []
+        }
+      ],
+      "product_source": [
+        "l2"
+      ],
+      "units": "in",
+      "figure_reference": "116",
+      "text": "116t. Air Pump, with lever handle, frame of solid mahogany, highly polished, 31x19 in., brass cylinders 12x4 in.\nbrass tubes and stopcock, heavy brass plate 12 in. dia., the plate is elevated 43 in. from the\nfloor. ...$125.00",
+      "line_ids": [
+        "l2",
+        "l8",
+        "l24",
+        "l20"
+      ]
+    },
+    {
+      "id": "e2",
+      "bbox": [
+        65,
+        932,
+        811,
+        960
+      ],
+      "review": true,
+      "item_number": "116a",
+      "product_name": "Manometer Gauges",
+      "description": "Manometer Gauges, for above air pumps",
+      "price": "5.00",
+      "currency": "$",
+      "price_text": "5.00",
+      "currency_source": "inferred_column",
+      "currency_evidence": [
+        "l20"
+      ],
+      "measurements": [],
+      "product_source": [
+        "l13"
+      ],
+      "units": null,
+      "figure_reference": null,
+      "text": "116a. Manometer Gauges, for above air pumps 5.00",
+      "line_ids": [
+        "l31",
+        "l13",
+        "l30"
+      ]
+    },
+    {
+      "id": "e3",
+      "bbox": [
+        63,
+        949,
+        810,
+        1032
+      ],
+      "review": true,
+      "item_number": "117t",
+      "product_name": "Air Pump, Rotatory",
+      "description": "Air Pump, Rotatory, for compressing and exhausting gases. The construction of the pump is such that a\npressure of 100 lbs. to the square inch can be obtained with comparatively little effort. Height\nof the pump from floor to top of wheel 40 in., size of base 14x14 in., dia. of wheel 20 in., dia. of\nchamber 6 1/2x2 in. stroke. Weight of pump 90 lbs.",
+      "price": "35.00",
+      "currency": "$",
+      "price_text": "35.00",
+      "currency_source": "inferred_column",
+      "currency_evidence": [
+        "l20"
+      ],
+      "measurements": [
+        {
+          "text": "100 lbs. to the square inch",
+          "value": "100",
+          "unit": "lbs. to the square inch",
+          "line_id": "l6",
+          "review": true,
+          "alternatives": []
+        },
+        {
+          "text": "40 in.",
+          "value": "40",
+          "unit": "in",
+          "line_id": "l7",
+          "review": true,
+          "alternatives": []
+        },
+        {
+          "text": "14x14 in.",
+          "value": "14x14",
+          "unit": "in",
+          "line_id": "l7",
+          "review": true,
+          "alternatives": [
+            "14xl4 in."
+          ]
+        },
+        {
+          "text": "20 in.",
+          "value": "20",
+          "unit": "in",
+          "line_id": "l7",
+          "review": true,
+          "alternatives": []
+        },
+        {
+          "text": "6 1/2x2 in.",
+          "value": "6 1/2x2",
+          "unit": "in",
+          "line_id": "l14",
+          "review": true,
+          "alternatives": [
+            "61x2 in.",
+            "64x2 in.",
+            "6hx2 in.",
+            "6x2 in."
+          ]
+        },
+        {
+          "text": "90 lbs.",
+          "value": "90",
+          "unit": "lbs",
+          "line_id": "l14",
+          "review": true,
+          "alternatives": []
+        }
+      ],
+      "product_source": [
+        "l1"
+      ],
+      "units": "lbs. to the square inch",
+      "figure_reference": "117",
+      "text": "117t. Air Pump, Rotatory, for compressing and exhausting gases. The construction of the pump is such that a\npressure of 100 lbs. to the square inch can be obtained with comparatively little effort. Height\nof the pump from floor to top of wheel 40 in., size of base 14x14 in., dia. of wheel 20 in., dia. of\nchamber 6 1/2x2 in. stroke. Weight of pump 90 lbs. 35.00",
+      "line_ids": [
+        "l1",
+        "l6",
+        "l7",
+        "l14",
+        "l26"
+      ]
+    },
+    {
+      "id": "e4",
+      "bbox": [
+        64,
+        1021,
+        809,
+        1067
+      ],
+      "review": true,
+      "item_number": "118t",
+      "product_name": "Air Pump, Rotatory, double wheel",
+      "description": "Rotatory, double wheel. Height of pump from floor to top of wheel 43 1/2 in., size of base\n14x14in., dia. of wheel 20 1/2 in.; dia. of chamber 8x2 in. stroke, Weight of entire pump 150 lbs",
+      "price": "50.00",
+      "currency": "$",
+      "price_text": "50.00",
+      "currency_source": "inferred_column",
+      "currency_evidence": [
+        "l20"
+      ],
+      "measurements": [
+        {
+          "text": "43 1/2 in.",
+          "value": "43 1/2",
+          "unit": "in",
+          "line_id": "l3",
+          "review": true,
+          "alternatives": [
+            "43 in.",
+            "431 in.",
+            "43h in."
+          ]
+        },
+        {
+          "text": "14x14in.",
+          "value": "14x14",
+          "unit": "in",
+          "line_id": "l9",
+          "review": true,
+          "alternatives": []
+        },
+        {
+          "text": "20 1/2 in.",
+          "value": "20 1/2",
+          "unit": "in",
+          "line_id": "l9",
+          "review": true,
+          "alternatives": [
+            "20 in.",
+            "201 in.",
+            "204 in.",
+            "20g in."
+          ]
+        },
+        {
+          "text": "8x2 in.",
+          "value": "8x2",
+          "unit": "in",
+          "line_id": "l9",
+          "review": true,
+          "alternatives": [
+            "Sx2 in."
+          ]
+        },
+        {
+          "text": "150 lbs.",
+          "value": "150",
+          "unit": "lbs",
+          "line_id": "l9",
+          "review": true,
+          "alternatives": []
+        }
+      ],
+      "product_source": [
+        "l1",
+        "l3"
+      ],
+      "units": "in",
+      "figure_reference": "118",
+      "text": "118t. Rotatory, double wheel. Height of pump from floor to top of wheel 43 1/2 in., size of base\n14x14in., dia. of wheel 20 1/2 in.; dia. of chamber 8x2 in. stroke, Weight of entire pump 150 lbs... 50.00",
+      "line_ids": [
+        "l32",
+        "l3",
+        "l9",
+        "l29"
+      ]
+    },
+    {
+      "id": "e5",
+      "bbox": [
+        65,
+        1058,
+        809,
+        1139
+      ],
+      "review": true,
+      "item_number": "119t",
+      "product_name": "Air Pump with Receiver",
+      "description": "with Receiver, for compressed air, No 1. The receiver is 22 in. high and 10 in. in dia., tested\nto 100 lbs. hydraulic pressure, and warranted to stand the maximum pressure of 50 lbs. Air\npump is 21 1/2 in. high. Both are nickel-plated and well finished. Complete, with test-gauge and\n4 feet lined rubber tubing and 4 feet silk covered rubber tubing..",
+      "price": "30.00",
+      "currency": "$",
+      "price_text": "30.00",
+      "currency_source": "inferred_column",
+      "currency_evidence": [
+        "l20"
+      ],
+      "measurements": [
+        {
+          "text": "22 in.",
+          "value": "22",
+          "unit": "in",
+          "line_id": "l5",
+          "review": true,
+          "alternatives": []
+        },
+        {
+          "text": "10 in.",
+          "value": "10",
+          "unit": "in",
+          "line_id": "l5",
+          "review": true,
+          "alternatives": []
+        },
+        {
+          "text": "100 lbs.",
+          "value": "100",
+          "unit": "lbs",
+          "line_id": "l10",
+          "review": true,
+          "alternatives": []
+        },
+        {
+          "text": "50 lbs.",
+          "value": "50",
+          "unit": "lbs",
+          "line_id": "l10",
+          "review": true,
+          "alternatives": []
+        },
+        {
+          "text": "21 1/2 in.",
+          "value": "21 1/2",
+          "unit": "in",
+          "line_id": "l11",
+          "review": true,
+          "alternatives": [
+            "21 in.",
+            "21h in.",
+            "2l in.",
+            "2lh in."
+          ]
+        },
+        {
+          "text": "4 feet",
+          "value": "4",
+          "unit": "feet",
+          "line_id": "l12",
+          "review": true,
+          "alternatives": []
+        },
+        {
+          "text": "4 feet",
+          "value": "4",
+          "unit": "feet",
+          "line_id": "l12",
+          "review": true,
+          "alternatives": []
+        }
+      ],
+      "product_source": [
+        "l1",
+        "l5"
+      ],
+      "units": "in",
+      "figure_reference": "119",
+      "text": "119t. with Receiver, for compressed air, No 1. The receiver is 22 in. high and 10 in. in dia., tested\nto 100 lbs. hydraulic pressure, and warranted to stand the maximum pressure of 50 lbs. Air\npump is 21 1/2 in. high. Both are nickel-plated and well finished. Complete, with test-gauge and\n4 feet lined rubber tubing and 4 feet silk covered rubber tubing.. 30.00",
+      "line_ids": [
+        "l34",
+        "l5",
+        "l10",
+        "l11",
+        "l12",
+        "l27"
+      ]
+    },
+    {
+      "id": "e6",
+      "bbox": [
+        65,
+        1129,
+        809,
+        1176
+      ],
+      "review": true,
+      "item_number": "120t",
+      "product_name": "Air Pump with Receiver",
+      "description": "with Receiver, as above, but the receiver having 2 exhaust valves and two pieces of 4 feet\nsilk covered rubber tubing",
+      "price": "35.00",
+      "currency": "$",
+      "price_text": "35.00",
+      "currency_source": "inferred_column",
+      "currency_evidence": [
+        "l20"
+      ],
+      "measurements": [
+        {
+          "text": "4 feet",
+          "value": "4",
+          "unit": "feet",
+          "line_id": "l4",
+          "review": true,
+          "alternatives": [
+            "of4 feet"
+          ]
+        }
+      ],
+      "product_source": [
+        "l1",
+        "l4"
+      ],
+      "units": "feet",
+      "figure_reference": "120",
+      "text": "120t. with Receiver, as above, but the receiver having 2 exhaust valves and two pieces of 4 feet\nsilk covered rubber tubing ........ 35.00",
+      "line_ids": [
+        "l35",
+        "l4",
+        "l16",
+        "l25"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "f1",
+      "bbox": [
+        77,
+        147,
+        362,
+        444
+      ],
+      "review": true,
+      "crop": "figures/p_8d999c68e9c64b743e56_f1.png",
+      "reference": "116",
+      "reference_line": "l38",
+      "caption": null,
+      "description": "Air Pump, with lever handle, frame of solid mahogany, highly polished.",
+      "description_source": "linked_catalog_text",
+      "description_entry": "e1",
+      "needs_vlm": true,
+      "method": "connected ink"
+    },
+    {
+      "id": "f2",
+      "bbox": [
+        430,
+        171,
+        577,
+        445
+      ],
+      "review": true,
+      "crop": "figures/p_8d999c68e9c64b743e56_f2.png",
+      "reference": "117",
+      "reference_line": "l41",
+      "caption": null,
+      "description": "Air Pump, Rotatory, for compressing and exhausting gases.",
+      "description_source": "linked_catalog_text",
+      "description_entry": "e3",
+      "needs_vlm": true,
+      "method": "connected ink"
+    },
+    {
+      "id": "f3",
+      "bbox": [
+        661,
+        173,
+        809,
+        448
+      ],
+      "review": true,
+      "crop": "figures/p_8d999c68e9c64b743e56_f3.png",
+      "reference": "118",
+      "reference_line": "l39",
+      "caption": null,
+      "description": "Air Pump, Rotatory, double wheel.",
+      "description_source": "linked_catalog_text",
+      "description_entry": "e4",
+      "needs_vlm": true,
+      "method": "connected ink"
+    },
+    {
+      "id": "f5",
+      "bbox": [
+        65,
+        598,
+        323,
+        840
+      ],
+      "review": true,
+      "crop": "figures/p_8d999c68e9c64b743e56_f5.png",
+      "reference": "119",
+      "reference_line": "l36",
+      "caption": null,
+      "description": "Air Pump with Receiver, for compressed air, No 1.",
+      "description_source": "linked_catalog_text",
+      "description_entry": "e5",
+      "needs_vlm": true,
+      "method": "connected ink"
+    },
+    {
+      "id": "f4",
+      "bbox": [
+        382,
+        470,
+        808,
+        848
+      ],
+      "review": true,
+      "crop": "figures/p_8d999c68e9c64b743e56_f4.png",
+      "reference": "120",
+      "reference_line": "l37",
+      "caption": null,
+      "description": "Air Pump with Receiver.",
+      "description_source": "linked_catalog_text",
+      "description_entry": "e6",
+      "needs_vlm": true,
+      "method": "connected ink"
+    }
+  ],
+  "symbols": [],
+  "relationships": [
+    {
+      "source": "f1",
+      "target": "l38",
+      "kind": "printed_reference",
+      "evidence": "near drawing edge",
+      "review": true
+    },
+    {
+      "source": "f1",
+      "target": "e1",
+      "kind": "catalog",
+      "evidence": "unique repeated suffix series below printed figure",
+      "review": true
+    },
+    {
+      "source": "f2",
+      "target": "l41",
+      "kind": "printed_reference",
+      "evidence": "near drawing edge",
+      "review": true
+    },
+    {
+      "source": "f2",
+      "target": "e3",
+      "kind": "catalog",
+      "evidence": "unique repeated suffix series below printed figure",
+      "review": true
+    },
+    {
+      "source": "f3",
+      "target": "l39",
+      "kind": "printed_reference",
+      "evidence": "near drawing edge",
+      "review": true
+    },
+    {
+      "source": "f3",
+      "target": "e4",
+      "kind": "catalog",
+      "evidence": "unique repeated suffix series below printed figure",
+      "review": true
+    },
+    {
+      "source": "f5",
+      "target": "l36",
+      "kind": "printed_reference",
+      "evidence": "near drawing edge",
+      "review": true
+    },
+    {
+      "source": "f5",
+      "target": "e5",
+      "kind": "catalog",
+      "evidence": "unique repeated suffix series below printed figure",
+      "review": true
+    },
+    {
+      "source": "f4",
+      "target": "l37",
+      "kind": "printed_reference",
+      "evidence": "near drawing edge",
+      "review": true
+    },
+    {
+      "source": "f4",
+      "target": "e6",
+      "kind": "catalog",
+      "evidence": "unique repeated suffix series below printed figure",
+      "review": true
+    }
+  ],
+  "excluded_ocr": [
+    {
+      "id": "l42",
+      "category": "suppressed",
+      "reason": "weak stroke on dense equipment ink",
+      "text": "-",
+      "bbox": [
+        332,
+        157,
+        350,
+        172
+      ]
+    },
+    {
+      "id": "l44",
+      "category": "suppressed",
+      "reason": "weak or oversized isolated glyph on equipment ink",
+      "text": "L",
+      "bbox": [
+        523,
+        234,
+        534,
+        246
+      ]
+    },
+    {
+      "id": "l45",
+      "category": "suppressed",
+      "reason": "weak or oversized isolated glyph on equipment ink",
+      "text": "A",
+      "bbox": [
+        468,
+        168,
+        585,
+        319
+      ]
+    },
+    {
+      "id": "l46",
+      "category": "suppressed",
+      "reason": "weak or oversized isolated glyph on equipment ink",
+      "text": "2",
+      "bbox": [
+        499,
+        222,
+        561,
+        292
+      ]
+    },
+    {
+      "id": "l17",
+      "category": "watermark",
+      "reason": "pale lettering in a cluster with opposing slants",
+      "text": "Chicag",
+      "bbox": [
+        473,
+        435,
+        636,
+        579
+      ]
+    },
+    {
+      "id": "l15",
+      "category": "watermark",
+      "reason": "pale lettering in a cluster with opposing slants",
+      "text": "NewYork.",
+      "bbox": [
+        199,
+        418,
+        457,
+        650
+      ]
+    },
+    {
+      "id": "l28",
+      "category": "suppressed",
+      "reason": "weak or oversized isolated glyph on equipment ink",
+      "text": "T",
+      "bbox": [
+        426,
+        554,
+        474,
+        588
+      ]
+    },
+    {
+      "id": "l21",
+      "category": "suppressed",
+      "reason": "weak or oversized isolated glyph on equipment ink",
+      "text": "7",
+      "bbox": [
+        394,
+        525,
+        501,
+        662
+      ]
+    },
+    {
+      "id": "l22",
+      "category": "watermark",
+      "reason": "pale lettering in a cluster with opposing slants",
+      "text": "S&",
+      "bbox": [
+        466,
+        616,
+        557,
+        700
+      ]
+    },
+    {
+      "id": "l19",
+      "category": "watermark",
+      "reason": "pale lettering in a cluster with opposing slants",
+      "text": "CHAI",
+      "bbox": [
+        296,
+        609,
+        431,
+        711
+      ]
+    },
+    {
+      "id": "l47",
+      "category": "watermark",
+      "reason": "pale lettering in a cluster with opposing slants",
+      "text": "d",
+      "bbox": [
+        485,
+        635,
+        543,
+        692
+      ]
+    },
+    {
+      "id": "l18",
+      "category": "watermark",
+      "reason": "pale lettering in a cluster with opposing slants",
+      "text": "wark.",
+      "bbox": [
+        307,
+        786,
+        443,
+        881
+      ]
+    },
+    {
+      "id": "l23",
+      "category": "watermark",
+      "reason": "pale lettering in a cluster with opposing slants",
+      "text": "Hal",
+      "bbox": [
+        477,
+        821,
+        543,
+        867
+      ]
+    },
+    {
+      "id": "l48",
+      "category": "watermark",
+      "reason": "pale lettering in a cluster with opposing slants",
+      "text": "L",
+      "bbox": [
+        486,
+        847,
+        501,
+        860
+      ]
+    },
+    {
+      "id": "l43",
+      "category": "suppressed",
+      "reason": "isolated price leader dots",
+      "text": "..",
+      "bbox": [
+        730,
+        945,
+        746,
+        954
+      ]
+    }
+  ],
+  "duplicate_of": null,
+  "review": true,
+  "review_required": true,
+  "review_reason": "Unverified extraction",
+  "order_verified": false,
+  "unresolved": {
+    "unread_lines": [],
+    "unordered_blocks": [],
+    "figures": [
+      "f1",
+      "f2",
+      "f3",
+      "f5",
+      "f4"
+    ],
+    "symbols": [],
+    "generated_count": 0,
+    "asset_issues": []
+  },
+  "warnings": [],
+  "errors": []
+}

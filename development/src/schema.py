@@ -1,0 +1,336 @@
+"""XYXY edges, half-open, in stored image pixels. Origin at upper left."""
+
+import hashlib
+import json
+import os
+import tempfile
+from pathlib import Path
+from typing import Annotated, Literal
+
+from pydantic import AfterValidator, BaseModel, ConfigDict, Field, model_validator
+
+
+class Model(BaseModel):
+    model_config = ConfigDict(extra="forbid", allow_inf_nan=False)
+
+
+Score = Annotated[float, Field(ge=0, le=1)]
+Positive = Annotated[int, Field(gt=0)]
+Variant = Literal["rgb", "gray", "normalized", "denoised", "clahe", "otsu", "adaptive"]
+
+
+class Config(Model):
+    input_dir: str | None = None
+    output_dir: str = "/content/drive/MyDrive/Historical_Document_AI"
+    mode: Literal["sample", "full"] = "sample"
+    sample_limit: Positive = 2
+    device: Literal["auto", "cpu", "gpu"] = "auto"
+    layout_model: Literal["PP-DocLayout-L", "PP-DocLayoutV2"] = "PP-DocLayout-L"
+    detection_model: str = "PP-OCRv5_mobile_det"
+    recognition_model: str = "en_PP-OCRv5_mobile_rec"
+    table_model: Literal["SLANet_plus", "SLANet"] | None = "SLANet_plus"
+    layout_threshold: Score = 0.35
+    detection_threshold: Score = 0.4
+    review_threshold: Score = 0.82
+    symbol_threshold: Score = 0.93
+    batch_size: Positive = 1
+    max_retries: Annotated[int, Field(ge=0, le=6)] = 2
+    timeout: Positive = 600
+    resume: bool = True
+    force: bool = False
+    enable_vlm: bool = False
+    vlm_python: str = "/content/hda_vlm/bin/python"
+    vlm_limit: Positive = 6
+    max_tokens: Positive = 192
+    enable_kraken: bool = False
+    kraken_bin: str = "/content/hda_kraken/bin/kraken"
+    save_intermediate: bool = True
+    visualize: bool = True
+    visual_limit: Positive = 2
+    variants: Annotated[list[Variant], Field(min_length=1)] = [
+        "gray",
+        "normalized",
+        "denoised",
+    ]
+    deskew: bool = True
+    region_limit: Annotated[int, Field(ge=0)] = 12
+    instruction: str = "Transcribe and structure the historical document using original pixel coordinates."
+    training_format: Literal["structured", "messages"] = "structured"
+
+    @property
+    def root(self):
+        return Path(self.output_dir)
+
+    def discover(self):
+        choices = (
+            [Path(self.input_dir)]
+            if self.input_dir
+            else [
+                Path("/content/drive/MyDrive") / x
+                for x in ("book_image", "book_images")
+            ]
+        )
+        for folder in choices:
+            if not folder.is_dir():
+                continue
+            if folder.resolve().is_relative_to(self.root.resolve()):
+                raise ValueError("Input cannot be inside the output tree")
+            files = sorted(
+                (
+                    p
+                    for p in folder.iterdir()
+                    if p.is_file()
+                    and p.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp")
+                ),
+                key=lambda p: (p.name.casefold(), p.name),
+            )
+            if files:
+                return files[: self.sample_limit] if self.mode == "sample" else files
+        raise FileNotFoundError(f"No supported scans in {choices}")
+
+    def initialize(self):
+        for d in (
+            "config",
+            "src",
+            "cache",
+            "checkpoints",
+            "logs",
+            "evaluation",
+            "reports",
+            *(
+                "outputs/" + x
+                for x in [
+                    "preprocessed",
+                    "layout",
+                    "ocr",
+                    "figures",
+                    "symbols",
+                    "tables",
+                    "visualizations",
+                    "review_queue",
+                ]
+            ),
+        ):
+            (self.root / d).mkdir(parents=True, exist_ok=True)
+        save(self.root / "config/run.json", self.model_dump())
+        save(self.root / "config/page.schema.json", Page.model_json_schema())
+
+
+def encode(obj):
+    return json.dumps(
+        obj, ensure_ascii=False, allow_nan=False, sort_keys=True, separators=(",", ":")
+    )
+
+
+def digest(obj):
+    return hashlib.sha256(encode(obj).encode()).hexdigest()
+
+
+def atomic(path, data):
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as f:
+        f.write(data.encode("utf8") if isinstance(data, str) else data)
+    try:
+        os.replace(f.name, path)
+    finally:
+        Path(f.name).unlink(missing_ok=True)
+
+
+def save(path, obj):
+    atomic(path, encode(obj))
+
+
+def load(path):
+    return json.loads(Path(path).read_text(encoding="utf-8-sig"))
+
+
+def jsonl(path, rows):
+    atomic(path, "".join(encode(row) + "\n" for row in rows))
+
+
+def records(path):
+    return [
+        json.loads(x)
+        for x in Path(path).read_text(encoding="utf-8-sig").splitlines()
+        if x.strip()
+    ]
+
+
+def valid_box(b):
+    x, y, r, s = b
+    if not (0 <= x < r and 0 <= y < s):
+        raise ValueError("Invalid XYXY box")
+    return b
+
+
+Box = Annotated[tuple[int, int, int, int], AfterValidator(valid_box)]
+
+
+class Region(Model):
+    id: str
+    bbox: Box
+    review: bool = True
+
+
+class Layout(Region):
+    label: str
+    score: Score | None
+    cls_id: int | None
+    coordinate: tuple[float, float, float, float]
+    native_order: int | None = None
+
+
+class Line(Region):
+    polygon: list[tuple[float, float]]
+    text: str | None
+    score: Score | None
+    source: str
+    alternatives: list[dict] = []
+
+
+class Block(Region):
+    type: Literal[
+        "running_header",
+        "heading",
+        "paragraph",
+        "footnote",
+        "catchword",
+        "caption",
+        "page_number",
+        "index_entry",
+        "other_text",
+    ]
+    text: str | None
+    normalized: str | None
+    line_ids: list[str]
+    order: Positive | None
+
+
+class Cell(Model):
+    row: int = Field(ge=0)
+    column: int = Field(ge=0)
+    rowspan: Positive = 1
+    colspan: Positive = 1
+    bbox: Box | None = None
+    text: str | None = None
+    line_ids: list[str] = []
+
+
+class Table(Region):
+    method: str
+    cells: list[Cell]
+    structure: list[str] = []
+    score: Score | None = None
+
+
+class Entry(Region):
+    item_number: str | None = None
+    product_name: str | None = None
+    description: str | None = None
+    price: str | None = None
+    currency: str | None = None
+    units: str | None = None
+    figure_reference: str | None = None
+    text: str
+    line_ids: list[str]
+
+
+class Figure(Region):
+    crop: str
+    reference: str | None = None
+    reference_line: str | None = None
+    caption: str | None = None
+    description: str | None = None
+    description_source: Literal["generated"] | None = None
+    method: str
+
+
+class Symbol(Region):
+    crop: str
+    unicode: str | None = None
+    word: str | None = None
+    word_line: str | None = None
+    score: Score | None = None
+    method: str
+
+
+class Link(Model):
+    source: str
+    target: str
+    kind: Literal[
+        "caption", "printed_reference", "catalog", "word", "heading", "footnote"
+    ]
+    evidence: str
+    review: bool = True
+
+
+class Page(Model):
+    schema_version: Literal["1.0"] = "1.0"
+    page_id: str
+    filename: str
+    width: Positive | None = None
+    height: Positive | None = None
+    printed_page_number: str | None = None
+    status: Literal["complete", "partial", "failed"] = "failed"
+    blank: Literal["blank", "candidate", "nonblank", "unknown"] = "unknown"
+    layout: list[Layout] = []
+    lines: list[Line] = []
+    text_blocks: list[Block] = []
+    tables: list[Table] = []
+    catalog_entries: list[Entry] = []
+    figures: list[Figure] = []
+    symbols: list[Symbol] = []
+    relationships: list[Link] = []
+    generated: list[dict] = []
+    metadata: dict = {}
+    models: dict = {}
+    seconds: float = Field(default=0, ge=0)
+    warnings: list[str] = []
+    errors: list[str] = []
+    quality: dict = {}
+    review: bool = True
+
+    @model_validator(mode="after")
+    def check(self):
+        if self.status != "failed" and not (self.width and self.height):
+            raise ValueError("Missing dimensions")
+        objects = (
+            self.layout
+            + self.lines
+            + self.text_blocks
+            + self.tables
+            + self.catalog_entries
+            + self.figures
+            + self.symbols
+        )
+        ids = {r.id for r in objects}
+        if len(ids) != len(objects):
+            raise ValueError("Duplicate region IDs")
+
+        def bounds(x, y):
+            if not (
+                self.width
+                and self.height
+                and 0 <= x <= self.width
+                and 0 <= y <= self.height
+            ):
+                raise ValueError("Out of bounds")
+
+        for r in objects:
+            bounds(*r.bbox[2:])
+            if isinstance(r, Line):
+                for pt in r.polygon:
+                    bounds(*pt)
+            if isinstance(r, Table):
+                for cell in r.cells:
+                    if cell.bbox:
+                        bounds(*cell.bbox[2:])
+        for link in self.relationships:
+            if {link.source, link.target} - ids:
+                raise ValueError("Dangling relationship")
+        return self
+
+
+def validate(page):
+    return Page.model_validate_json(page.model_dump_json(warnings="error"))

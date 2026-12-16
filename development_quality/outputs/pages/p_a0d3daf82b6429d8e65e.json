@@ -1,0 +1,1507 @@
+{
+  "schema_version": "1.0",
+  "page_id": "p_a0d3daf82b6429d8e65e",
+  "filename": "1797258380216.jpg",
+  "image": "originals/d2fe43a396a64ce4c0592165822dc7da82d4f1da01de424ea4a2436a6468c016.jpg",
+  "sha256": "d2fe43a396a64ce4c0592165822dc7da82d4f1da01de424ea4a2436a6468c016",
+  "width": 891,
+  "height": 1280,
+  "printed_page_number": null,
+  "status": "complete",
+  "blank": "nonblank",
+  "text_blocks": [
+    {
+      "id": "b1",
+      "bbox": [
+        253,
+        160,
+        450,
+        181
+      ],
+      "review": true,
+      "type": "running_header",
+      "text": "BUTTER",
+      "normalized": "BUTTER",
+      "line_ids": [
+        "l43"
+      ],
+      "order": 1,
+      "reason": "header layout or short uppercase line above body",
+      "layout_ids": [
+        "r8",
+        "r9"
+      ],
+      "normalization_notes": []
+    },
+    {
+      "id": "b2",
+      "bbox": [
+        102,
+        185,
+        601,
+        333
+      ],
+      "review": true,
+      "type": "paragraph",
+      "text": "les impure by some fluid mercury, or by ome cinnabar,\nwhich are raifed along with it: but it is easily purified from\nthee extraneous fubitances by a fecond diftillation with a\ngentle heat, when it pases very white and pure. This\nfecond diftillation, as all other repeated diftillations and\nublimations for the purifying of fubstances, is called recti-\nfication.",
+      "normalized": "les impure by some fluid mercury, or by ome cinnabar,\nwhich are raifed along with it: but it is easily purified from\nthee extraneous fubitances by a fecond distillation with a\ngentle heat, when it pases very white and pure. This\nfecond diftillation, as all other repeated diftillations and\nublimations for the purifying of substances, is called recti-\nfication.",
+      "line_ids": [
+        "l9",
+        "l14",
+        "l15",
+        "l7",
+        "l24",
+        "l11",
+        "l45"
+      ],
+      "order": 2,
+      "reason": "body line geometry",
+      "layout_ids": [
+        "r1"
+      ],
+      "normalization_notes": [
+        "diftillation → distillation (crop1:2, review)",
+        "fubstances, → substances, (gray:10, review)"
+      ]
+    },
+    {
+      "id": "b3",
+      "bbox": [
+        102,
+        330,
+        599,
+        494
+      ],
+      "review": true,
+      "type": "paragraph",
+      "text": "Sweet ublimate, mercurial panacea, and white precipitate,\nare alfo mercurial combinations with marine acid; and, like\nthe corrofive fublimate, are capable of being decompofed by\nmeans of regulus of antimony, and of forming with it\nkinds of butter of antimony. But Lemeri observes, that\nthese butters are lefs cautic than that made with corroive\nfublimate; undoubtedly, becaufe thefe mercurial compounds\ncontain lefs marine acid.",
+      "normalized": "Sweet ublimate, mercurial panacea, and white precipitate,\nare alfo mercurial combinations with marine acid; and, like\nthe corrosive sublimate, are capable of being decomposed by\nmeans of regulus of antimony, and of forming with it\nkinds of butter of antimony. But Lemeri observes, that\nthese butters are lefs cautic than that made with corroive\nfublimate; undoubtedly, because these mercurial compounds\ncontain lefs marine acid.",
+      "line_ids": [
+        "l35",
+        "l23",
+        "l10",
+        "l16",
+        "l17",
+        "l29",
+        "l21",
+        "l42"
+      ],
+      "order": 3,
+      "reason": "body line geometry",
+      "layout_ids": [
+        "r5"
+      ],
+      "normalization_notes": [
+        "corrofive → corrosive (normalized:17, review)",
+        "decompofed → decomposed (normalized:17, review)",
+        "fublimate, → sublimate, (gray:17, review)",
+        "becaufe → because (crop5:7, review)",
+        "thefe → these (normalized:25, review)"
+      ]
+    },
+    {
+      "id": "b4",
+      "bbox": [
+        101,
+        491,
+        598,
+        636
+      ],
+      "review": true,
+      "type": "paragraph",
+      "text": "Lastly, butter of antimony may be made with luna cornea,\nwhich is a combination of silver with very concentrated\nmarine acid, which is nearly in the same state as it is in\ncorrosive fublimate, (See Luna CorneA); because the\nmarine acid has lefs affinity with silver than with regulus of\nantimony. This butter is called the lunar butter of anti-\nmony.",
+      "normalized": "Lastly, butter of antimony may be made with luna cornea,\nwhich is a combination of silver with very concentrated\nmarine acid, which is nearly in the same state as it is in\ncorrosive fublimate, (See Luna CorneA); because the\nmarine acid has lefs affinity with silver than with regulus of\nantimony. This butter is called the lunar butter of anti-\nmony.",
+      "line_ids": [
+        "l33",
+        "l28",
+        "l27",
+        "l22",
+        "l26",
+        "l5",
+        "l47"
+      ],
+      "order": 4,
+      "reason": "body line geometry",
+      "layout_ids": [
+        "r3"
+      ],
+      "normalization_notes": []
+    },
+    {
+      "id": "b5",
+      "bbox": [
+        101,
+        631,
+        598,
+        782
+      ],
+      "review": true,
+      "type": "paragraph",
+      "text": "Butter of antimony then contains a very concentrated\nmarine acid, which is not fo intimately engaged with the\nregulus of antimony as to lofe all its properties; hence we\nmay account for the property which the butter of antimony\nhas of attracting moiture from air, and for its causticity;\nfor it is strongly corrosive, and is applied, like lapis infer-\nnalis, to ulcers and to carious bones. See CausriciTy.",
+      "normalized": "Butter of antimony then contains a very concentrated\nmarine acid, which is not fo intimately engaged with the\nregulus of antimony as to lofe all its properties; hence we\nmay account for the property which the butter of antimony\nhas of attracting moiture from air, and for its causticity;\nfor it is strongly corrosive, and is applied, like lapis infer-\nnalis, to ulcers and to carious bones. See CausriciTy.",
+      "line_ids": [
+        "l34",
+        "l18",
+        "l25",
+        "l12",
+        "l6",
+        "l19",
+        "l38"
+      ],
+      "order": 5,
+      "reason": "body line geometry",
+      "layout_ids": [
+        "r12",
+        "r2"
+      ],
+      "normalization_notes": []
+    },
+    {
+      "id": "b6",
+      "bbox": [
+        100,
+        774,
+        597,
+        858
+      ],
+      "review": true,
+      "type": "paragraph",
+      "text": "This metallic falt has been called butter, from its con-\nfistence, which is nearly the fame as that of butter, and\nfrom the facility with which it melts with a very gentle\nheat.",
+      "normalized": "This metallic falt has been called butter, from its con-\nfistence, which is nearly the fame as that of butter, and\nfrom the facility with which it melts with a very gentle\nheat.",
+      "line_ids": [
+        "l36",
+        "l3",
+        "l4",
+        "l48"
+      ],
+      "order": 6,
+      "reason": "body line geometry",
+      "layout_ids": [
+        "r11",
+        "r2"
+      ],
+      "normalization_notes": []
+    },
+    {
+      "id": "b7",
+      "bbox": [
+        99,
+        853,
+        597,
+        944
+      ],
+      "review": true,
+      "type": "paragraph",
+      "text": "Butter of antimony ought to be clafed amongst the falts\nwhich are at once crystallizable and deliquescent; for\nhowever confufed the mafs feems after diftillation, it is in\nfact a heap of very small crystals.",
+      "normalized": "Butter of antimony ought to be clased amongst the salts\nwhich are at once crystallizable and deliquescent; for\nhowever confused the mass seems after distillation, it is in\nfact a heap of very small crystals.",
+      "line_ids": [
+        "l32",
+        "l20",
+        "l30",
+        "l41"
+      ],
+      "order": 7,
+      "reason": "body line geometry",
+      "layout_ids": [
+        "r6"
+      ],
+      "normalization_notes": [
+        "clafed → clased (gray:61, review)",
+        "falts → salts (gray:61, review)",
+        "confufed → confused (normalized:66, review)",
+        "feems → seems (normalized:66, review)",
+        "mafs → mass (gray:65, review)",
+        "diftillation, → distillation, (gray:65, review)"
+      ]
+    },
+    {
+      "id": "b8",
+      "bbox": [
+        99,
+        937,
+        594,
+        1001
+      ],
+      "review": true,
+      "type": "paragraph",
+      "text": "By the operation of butter of antimony, and its pro-\nperties, feveral esential properties of the marine acid and\nof regulus of antimony are difcovered.",
+      "normalized": "By the operation of butter of antimony, and its pro-\nperties, feveral esential properties of the marine acid and\nof regulus of antimony are discovered.",
+      "line_ids": [
+        "l39",
+        "l31",
+        "l40"
+      ],
+      "order": 8,
+      "reason": "body line geometry",
+      "layout_ids": [
+        "r7"
+      ],
+      "normalization_notes": [
+        "difcovered. → discovered. (gray:73, review)"
+      ]
+    },
+    {
+      "id": "b9",
+      "bbox": [
+        97,
+        994,
+        598,
+        1104
+      ],
+      "review": true,
+      "type": "paragraph",
+      "text": "First, although the marine acid has a great affinity with\nthis semi-metal, it cannot diffolve it, but when highly\nconcentrated. This phenomenon is analogous to those\npreented by the marine acid with mercury and with silver,\nto both which it has a great affinity, but which it cannot",
+      "normalized": "First, although the marine acid has a great affinity with\nthis semi-metal, it cannot diffolve it, but when highly\nconcentrated. This phenomenon is analogous to those\npreented by the marine acid with mercury and with silver,\nto both which it has a great affinity, but which it cannot",
+      "line_ids": [
+        "l37",
+        "l13",
+        "l8",
+        "l2",
+        "l1"
+      ],
+      "order": 9,
+      "reason": "body line geometry",
+      "layout_ids": [
+        "r4"
+      ],
+      "normalization_notes": []
+    },
+    {
+      "id": "b10",
+      "bbox": [
+        327,
+        1101,
+        372,
+        1126
+      ],
+      "review": true,
+      "type": "signature",
+      "text": "O 3",
+      "normalized": "O 3",
+      "line_ids": [
+        "l54",
+        "l46"
+      ],
+      "order": 10,
+      "reason": "footer letter and gathering numeral",
+      "layout_ids": [
+        "r4",
+        "r10"
+      ],
+      "normalization_notes": []
+    },
+    {
+      "id": "b11",
+      "bbox": [
+        528,
+        1099,
+        596,
+        1121
+      ],
+      "review": true,
+      "type": "catchword",
+      "text": "diffolve",
+      "normalized": "diffolve",
+      "line_ids": [
+        "l44"
+      ],
+      "order": 11,
+      "reason": "isolated word at foot aligned to body end",
+      "layout_ids": [
+        "r4"
+      ],
+      "normalization_notes": []
+    }
+  ],
+  "lines": [
+    {
+      "id": "l43",
+      "bbox": [
+        253,
+        160,
+        450,
+        181
+      ],
+      "review": false,
+      "text": "BUTTER",
+      "score": 0.9997490048408508,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 2
+    },
+    {
+      "id": "l9",
+      "bbox": [
+        103,
+        185,
+        599,
+        216
+      ],
+      "review": true,
+      "text": "les impure by some fluid mercury, or by ome cinnabar,",
+      "score": 0.9736961722373962,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 3
+    },
+    {
+      "id": "l14",
+      "bbox": [
+        103,
+        208,
+        599,
+        236
+      ],
+      "review": true,
+      "text": "which are raifed along with it: but it is easily purified from",
+      "score": 0.9707198143005371,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 3
+    },
+    {
+      "id": "l15",
+      "bbox": [
+        103,
+        228,
+        600,
+        256
+      ],
+      "review": true,
+      "text": "thee extraneous fubitances by a fecond diftillation with a",
+      "score": 0.9726418256759644,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 3
+    },
+    {
+      "id": "l7",
+      "bbox": [
+        103,
+        247,
+        601,
+        275
+      ],
+      "review": true,
+      "text": "gentle heat, when it pases very white and pure. This",
+      "score": 0.9899806380271912,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 3
+    },
+    {
+      "id": "l24",
+      "bbox": [
+        104,
+        269,
+        597,
+        295
+      ],
+      "review": true,
+      "text": "fecond diftillation, as all other repeated diftillations and",
+      "score": 0.9812846779823303,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 3
+    },
+    {
+      "id": "l11",
+      "bbox": [
+        103,
+        289,
+        598,
+        317
+      ],
+      "review": true,
+      "text": "ublimations for the purifying of fubstances, is called recti-",
+      "score": 0.9783685803413391,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 3
+    },
+    {
+      "id": "l45",
+      "bbox": [
+        102,
+        309,
+        167,
+        333
+      ],
+      "review": false,
+      "text": "fication.",
+      "score": 0.9993431568145752,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 3
+    },
+    {
+      "id": "l35",
+      "bbox": [
+        120,
+        330,
+        598,
+        357
+      ],
+      "review": false,
+      "text": "Sweet ublimate, mercurial panacea, and white precipitate,",
+      "score": 0.9884290099143982,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 3
+    },
+    {
+      "id": "l23",
+      "bbox": [
+        103,
+        350,
+        598,
+        377
+      ],
+      "review": true,
+      "text": "are alfo mercurial combinations with marine acid; and, like",
+      "score": 0.9769412279129028,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 3
+    },
+    {
+      "id": "l10",
+      "bbox": [
+        103,
+        370,
+        598,
+        398
+      ],
+      "review": true,
+      "text": "the corrofive fublimate, are capable of being decompofed by",
+      "score": 0.9856044054031372,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 3
+    },
+    {
+      "id": "l16",
+      "bbox": [
+        102,
+        391,
+        599,
+        419
+      ],
+      "review": false,
+      "text": "means of regulus of antimony, and of forming with it",
+      "score": 0.9855549335479736,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 3
+    },
+    {
+      "id": "l17",
+      "bbox": [
+        102,
+        409,
+        599,
+        436
+      ],
+      "review": true,
+      "text": "kinds of butter of antimony. But Lemeri observes, that",
+      "score": 0.9786518216133118,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 3
+    },
+    {
+      "id": "l29",
+      "bbox": [
+        103,
+        429,
+        598,
+        457
+      ],
+      "review": true,
+      "text": "these butters are lefs cautic than that made with corroive",
+      "score": 0.963371992111206,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 3
+    },
+    {
+      "id": "l21",
+      "bbox": [
+        103,
+        450,
+        598,
+        479
+      ],
+      "review": true,
+      "text": "fublimate; undoubtedly, becaufe thefe mercurial compounds",
+      "score": 0.9730966091156006,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 3
+    },
+    {
+      "id": "l42",
+      "bbox": [
+        104,
+        474,
+        306,
+        494
+      ],
+      "review": true,
+      "text": "contain lefs marine acid.",
+      "score": 0.9887421131134033,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 3
+    },
+    {
+      "id": "l33",
+      "bbox": [
+        118,
+        491,
+        597,
+        516
+      ],
+      "review": true,
+      "text": "Lastly, butter of antimony may be made with luna cornea,",
+      "score": 0.9857358932495117,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 3
+    },
+    {
+      "id": "l28",
+      "bbox": [
+        104,
+        512,
+        597,
+        536
+      ],
+      "review": true,
+      "text": "which is a combination of silver with very concentrated",
+      "score": 0.9780068397521973,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 3
+    },
+    {
+      "id": "l27",
+      "bbox": [
+        102,
+        532,
+        598,
+        556
+      ],
+      "review": true,
+      "text": "marine acid, which is nearly in the same state as it is in",
+      "score": 0.9875205755233765,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 3
+    },
+    {
+      "id": "l22",
+      "bbox": [
+        103,
+        552,
+        598,
+        578
+      ],
+      "review": true,
+      "text": "corrosive fublimate, (See Luna CorneA); because the",
+      "score": 0.920340895652771,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 3
+    },
+    {
+      "id": "l26",
+      "bbox": [
+        101,
+        571,
+        597,
+        596
+      ],
+      "review": true,
+      "text": "marine acid has lefs affinity with silver than with regulus of",
+      "score": 0.9757007360458374,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 3
+    },
+    {
+      "id": "l5",
+      "bbox": [
+        102,
+        593,
+        597,
+        620
+      ],
+      "review": true,
+      "text": "antimony. This butter is called the lunar butter of anti-",
+      "score": 0.9854616522789001,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 5
+    },
+    {
+      "id": "l47",
+      "bbox": [
+        102,
+        615,
+        147,
+        636
+      ],
+      "review": false,
+      "text": "mony.",
+      "score": 0.9814864993095398,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 3
+    },
+    {
+      "id": "l34",
+      "bbox": [
+        118,
+        631,
+        597,
+        657
+      ],
+      "review": false,
+      "text": "Butter of antimony then contains a very concentrated",
+      "score": 0.9987814426422119,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 4
+    },
+    {
+      "id": "l18",
+      "bbox": [
+        101,
+        653,
+        598,
+        678
+      ],
+      "review": true,
+      "text": "marine acid, which is not fo intimately engaged with the",
+      "score": 0.9876936674118042,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 4
+    },
+    {
+      "id": "l25",
+      "bbox": [
+        104,
+        673,
+        598,
+        698
+      ],
+      "review": true,
+      "text": "regulus of antimony as to lofe all its properties; hence we",
+      "score": 0.9957703948020935,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 4
+    },
+    {
+      "id": "l12",
+      "bbox": [
+        102,
+        693,
+        597,
+        720
+      ],
+      "review": false,
+      "text": "may account for the property which the butter of antimony",
+      "score": 0.9959262609481812,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 4
+    },
+    {
+      "id": "l6",
+      "bbox": [
+        102,
+        713,
+        596,
+        741
+      ],
+      "review": true,
+      "text": "has of attracting moiture from air, and for its causticity;",
+      "score": 0.9675482511520386,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 4
+    },
+    {
+      "id": "l19",
+      "bbox": [
+        102,
+        733,
+        596,
+        758
+      ],
+      "review": true,
+      "text": "for it is strongly corrosive, and is applied, like lapis infer-",
+      "score": 0.9759435057640076,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 4
+    },
+    {
+      "id": "l38",
+      "bbox": [
+        102,
+        753,
+        577,
+        782
+      ],
+      "review": true,
+      "text": "nalis, to ulcers and to carious bones. See CausriciTy.",
+      "score": 0.9697964787483215,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 4
+    },
+    {
+      "id": "l36",
+      "bbox": [
+        122,
+        774,
+        595,
+        799
+      ],
+      "review": true,
+      "text": "This metallic falt has been called butter, from its con-",
+      "score": 0.9866557717323303,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 5
+    },
+    {
+      "id": "l3",
+      "bbox": [
+        101,
+        792,
+        597,
+        820
+      ],
+      "review": true,
+      "text": "fistence, which is nearly the fame as that of butter, and",
+      "score": 0.9776926040649414,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 4
+    },
+    {
+      "id": "l4",
+      "bbox": [
+        100,
+        812,
+        597,
+        842
+      ],
+      "review": false,
+      "text": "from the facility with which it melts with a very gentle",
+      "score": 0.9869605302810669,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 4
+    },
+    {
+      "id": "l48",
+      "bbox": [
+        100,
+        834,
+        146,
+        858
+      ],
+      "review": false,
+      "text": "heat.",
+      "score": 0.9997763633728027,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 4
+    },
+    {
+      "id": "l32",
+      "bbox": [
+        117,
+        853,
+        597,
+        881
+      ],
+      "review": true,
+      "text": "Butter of antimony ought to be clafed amongst the falts",
+      "score": 0.9667375683784485,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 3
+    },
+    {
+      "id": "l20",
+      "bbox": [
+        101,
+        873,
+        595,
+        901
+      ],
+      "review": true,
+      "text": "which are at once crystallizable and deliquescent; for",
+      "score": 0.973203718662262,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 4
+    },
+    {
+      "id": "l30",
+      "bbox": [
+        101,
+        894,
+        595,
+        921
+      ],
+      "review": true,
+      "text": "however confufed the mafs feems after diftillation, it is in",
+      "score": 0.961226761341095,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 3
+    },
+    {
+      "id": "l41",
+      "bbox": [
+        99,
+        913,
+        383,
+        944
+      ],
+      "review": true,
+      "text": "fact a heap of very small crystals.",
+      "score": 0.9859137535095215,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 5
+    },
+    {
+      "id": "l39",
+      "bbox": [
+        121,
+        937,
+        594,
+        961
+      ],
+      "review": false,
+      "text": "By the operation of butter of antimony, and its pro-",
+      "score": 0.9960466623306274,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 3
+    },
+    {
+      "id": "l31",
+      "bbox": [
+        101,
+        956,
+        594,
+        981
+      ],
+      "review": true,
+      "text": "perties, feveral esential properties of the marine acid and",
+      "score": 0.9757797718048096,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 3
+    },
+    {
+      "id": "l40",
+      "bbox": [
+        99,
+        974,
+        419,
+        1001
+      ],
+      "review": true,
+      "text": "of regulus of antimony are difcovered.",
+      "score": 0.9836729764938354,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 4
+    },
+    {
+      "id": "l37",
+      "bbox": [
+        118,
+        994,
+        595,
+        1022
+      ],
+      "review": true,
+      "text": "First, although the marine acid has a great affinity with",
+      "score": 0.9845800995826721,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 3
+    },
+    {
+      "id": "l13",
+      "bbox": [
+        99,
+        1015,
+        594,
+        1041
+      ],
+      "review": true,
+      "text": "this semi-metal, it cannot diffolve it, but when highly",
+      "score": 0.9681817293167114,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 3
+    },
+    {
+      "id": "l8",
+      "bbox": [
+        97,
+        1036,
+        595,
+        1061
+      ],
+      "review": true,
+      "text": "concentrated. This phenomenon is analogous to those",
+      "score": 0.9819681644439697,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 3
+    },
+    {
+      "id": "l2",
+      "bbox": [
+        98,
+        1056,
+        596,
+        1084
+      ],
+      "review": true,
+      "text": "preented by the marine acid with mercury and with silver,",
+      "score": 0.9861770272254944,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 3
+    },
+    {
+      "id": "l1",
+      "bbox": [
+        98,
+        1075,
+        598,
+        1104
+      ],
+      "review": true,
+      "text": "to both which it has a great affinity, but which it cannot",
+      "score": 0.9894666075706482,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 3
+    },
+    {
+      "id": "l44",
+      "bbox": [
+        528,
+        1099,
+        596,
+        1121
+      ],
+      "review": true,
+      "text": "diffolve",
+      "score": 0.9760217666625977,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 3
+    },
+    {
+      "id": "l54",
+      "bbox": [
+        327,
+        1101,
+        356,
+        1121
+      ],
+      "review": true,
+      "text": "O",
+      "score": 0.9384154081344604,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 1
+    },
+    {
+      "id": "l46",
+      "bbox": [
+        348,
+        1104,
+        372,
+        1126
+      ],
+      "review": true,
+      "text": "3",
+      "score": 0.9998111128807068,
+      "reason": "selected on alignment, completeness, agreement and score",
+      "alternative_count": 2
+    }
+  ],
+  "tables": [],
+  "price_lists": [],
+  "catalog_entries": [],
+  "figures": [],
+  "symbols": [],
+  "relationships": [],
+  "excluded_ocr": [
+    {
+      "id": "l85",
+      "category": "adjacent_page",
+      "reason": "clipped edge column separated from dominant lines by a persistent vertical shadow",
+      "text": "and",
+      "bbox": [
+        0,
+        199,
+        35,
+        223
+      ]
+    },
+    {
+      "id": "l87",
+      "category": "adjacent_page",
+      "reason": "clipped edge column separated from dominant lines by a persistent vertical shadow",
+      "text": "with",
+      "bbox": [
+        0,
+        238,
+        37,
+        262
+      ]
+    },
+    {
+      "id": "l75",
+      "category": "adjacent_page",
+      "reason": "clipped edge column separated from dominant lines by a persistent vertical shadow",
+      "text": "the",
+      "bbox": [
+        1,
+        260,
+        38,
+        283
+      ]
+    },
+    {
+      "id": "l73",
+      "category": "adjacent_page",
+      "reason": "clipped edge column separated from dominant lines by a persistent vertical shadow",
+      "text": "ight",
+      "bbox": [
+        0,
+        281,
+        37,
+        305
+      ]
+    },
+    {
+      "id": "l83",
+      "category": "adjacent_page",
+      "reason": "clipped edge column separated from dominant lines by a persistent vertical shadow",
+      "text": "atile",
+      "bbox": [
+        0,
+        301,
+        37,
+        324
+      ]
+    },
+    {
+      "id": "l88",
+      "category": "uncertain",
+      "reason": "tiny low-confidence regional fragment",
+      "text": "J",
+      "bbox": [
+        103,
+        329,
+        113,
+        335
+      ]
+    },
+    {
+      "id": "l62",
+      "category": "adjacent_page",
+      "reason": "clipped edge column separated from dominant lines by a persistent vertical shadow",
+      "text": "has",
+      "bbox": [
+        0,
+        320,
+        38,
+        345
+      ]
+    },
+    {
+      "id": "l72",
+      "category": "adjacent_page",
+      "reason": "clipped edge column separated from dominant lines by a persistent vertical shadow",
+      "text": "ony",
+      "bbox": [
+        0,
+        360,
+        39,
+        388
+      ]
+    },
+    {
+      "id": "l86",
+      "category": "adjacent_page",
+      "reason": "clipped edge column separated from dominant lines by a persistent vertical shadow",
+      "text": "ofive",
+      "bbox": [
+        0,
+        381,
+        37,
+        405
+      ]
+    },
+    {
+      "id": "l74",
+      "category": "adjacent_page",
+      "reason": "clipped edge column separated from dominant lines by a persistent vertical shadow",
+      "text": "the",
+      "bbox": [
+        0,
+        402,
+        38,
+        425
+      ]
+    },
+    {
+      "id": "l57",
+      "category": "adjacent_page",
+      "reason": "clipped edge column separated from dominant lines by a persistent vertical shadow",
+      "text": "hur,",
+      "bbox": [
+        0,
+        419,
+        40,
+        450
+      ]
+    },
+    {
+      "id": "l84",
+      "category": "adjacent_page",
+      "reason": "clipped edge column separated from dominant lines by a persistent vertical shadow",
+      "text": "nore",
+      "bbox": [
+        0,
+        446,
+        38,
+        464
+      ]
+    },
+    {
+      "id": "l65",
+      "category": "adjacent_page",
+      "reason": "clipped edge column separated from dominant lines by a persistent vertical shadow",
+      "text": "y of",
+      "bbox": [
+        0,
+        461,
+        40,
+        489
+      ]
+    },
+    {
+      "id": "l69",
+      "category": "adjacent_page",
+      "reason": "clipped edge column separated from dominant lines by a persistent vertical shadow",
+      "text": "that",
+      "bbox": [
+        0,
+        483,
+        40,
+        505
+      ]
+    },
+    {
+      "id": "l59",
+      "category": "adjacent_page",
+      "reason": "clipped edge column separated from dominant lines by a persistent vertical shadow",
+      "text": "ts of",
+      "bbox": [
+        0,
+        501,
+        40,
+        529
+      ]
+    },
+    {
+      "id": "l64",
+      "category": "adjacent_page",
+      "reason": "clipped edge column separated from dominant lines by a persistent vertical shadow",
+      "text": "hod,",
+      "bbox": [
+        0,
+        542,
+        38,
+        569
+      ]
+    },
+    {
+      "id": "l67",
+      "category": "adjacent_page",
+      "reason": "clipped edge column separated from dominant lines by a persistent vertical shadow",
+      "text": "nade",
+      "bbox": [
+        0,
+        565,
+        40,
+        588
+      ]
+    },
+    {
+      "id": "l58",
+      "category": "adjacent_page",
+      "reason": "clipped edge column separated from dominant lines by a persistent vertical shadow",
+      "text": "fays,",
+      "bbox": [
+        0,
+        602,
+        40,
+        633
+      ]
+    },
+    {
+      "id": "l80",
+      "category": "adjacent_page",
+      "reason": "clipped edge column separated from dominant lines by a persistent vertical shadow",
+      "text": "con-",
+      "bbox": [
+        0,
+        628,
+        37,
+        647
+      ]
+    },
+    {
+      "id": "l66",
+      "category": "adjacent_page",
+      "reason": "clipped edge column separated from dominant lines by a persistent vertical shadow",
+      "text": "that",
+      "bbox": [
+        0,
+        644,
+        40,
+        668
+      ]
+    },
+    {
+      "id": "l63",
+      "category": "adjacent_page",
+      "reason": "clipped edge column separated from dominant lines by a persistent vertical shadow",
+      "text": "arti-",
+      "bbox": [
+        0,
+        665,
+        39,
+        690
+      ]
+    },
+    {
+      "id": "l71",
+      "category": "adjacent_page",
+      "reason": "clipped edge column separated from dominant lines by a persistent vertical shadow",
+      "text": "with",
+      "bbox": [
+        0,
+        703,
+        37,
+        729
+      ]
+    },
+    {
+      "id": "l68",
+      "category": "adjacent_page",
+      "reason": "clipped edge column separated from dominant lines by a persistent vertical shadow",
+      "text": "d is",
+      "bbox": [
+        0,
+        726,
+        39,
+        749
+      ]
+    },
+    {
+      "id": "l79",
+      "category": "adjacent_page",
+      "reason": "clipped edge column separated from dominant lines by a persistent vertical shadow",
+      "text": "lock",
+      "bbox": [
+        0,
+        746,
+        39,
+        768
+      ]
+    },
+    {
+      "id": "l81",
+      "category": "adjacent_page",
+      "reason": "clipped edge column separated from dominant lines by a persistent vertical shadow",
+      "text": "may",
+      "bbox": [
+        0,
+        768,
+        39,
+        790
+      ]
+    },
+    {
+      "id": "l89",
+      "category": "uncertain",
+      "reason": "tiny low-confidence regional fragment",
+      "text": "2",
+      "bbox": [
+        111,
+        783,
+        115,
+        787
+      ]
+    },
+    {
+      "id": "l77",
+      "category": "adjacent_page",
+      "reason": "clipped edge column separated from dominant lines by a persistent vertical shadow",
+      "text": "ented",
+      "bbox": [
+        0,
+        786,
+        38,
+        810
+      ]
+    },
+    {
+      "id": "l55",
+      "category": "adjacent_page",
+      "reason": "clipped edge column separated from dominant lines by a persistent vertical shadow",
+      "text": "by",
+      "bbox": [
+        0,
+        805,
+        40,
+        833
+      ]
+    },
+    {
+      "id": "l76",
+      "category": "adjacent_page",
+      "reason": "clipped edge column separated from dominant lines by a persistent vertical shadow",
+      "text": "the",
+      "bbox": [
+        0,
+        828,
+        38,
+        850
+      ]
+    },
+    {
+      "id": "l60",
+      "category": "adjacent_page",
+      "reason": "clipped edge column separated from dominant lines by a persistent vertical shadow",
+      "text": "nade",
+      "bbox": [
+        0,
+        866,
+        40,
+        890
+      ]
+    },
+    {
+      "id": "l61",
+      "category": "adjacent_page",
+      "reason": "clipped edge column separated from dominant lines by a persistent vertical shadow",
+      "text": "the",
+      "bbox": [
+        0,
+        886,
+        40,
+        910
+      ]
+    },
+    {
+      "id": "l78",
+      "category": "adjacent_page",
+      "reason": "clipped edge column separated from dominant lines by a persistent vertical shadow",
+      "text": "cury,",
+      "bbox": [
+        0,
+        909,
+        39,
+        933
+      ]
+    },
+    {
+      "id": "l70",
+      "category": "adjacent_page",
+      "reason": "clipped edge column separated from dominant lines by a persistent vertical shadow",
+      "text": "anti-",
+      "bbox": [
+        0,
+        930,
+        39,
+        951
+      ]
+    },
+    {
+      "id": "l52",
+      "category": "adjacent_page",
+      "reason": "clipped edge column separated from dominant lines by a persistent vertical shadow",
+      "text": "alled",
+      "bbox": [
+        0,
+        945,
+        42,
+        973
+      ]
+    },
+    {
+      "id": "l50",
+      "category": "adjacent_page",
+      "reason": "clipped edge column separated from dominant lines by a persistent vertical shadow",
+      "text": "and",
+      "bbox": [
+        0,
+        963,
+        46,
+        997
+      ]
+    },
+    {
+      "id": "l51",
+      "category": "adjacent_page",
+      "reason": "clipped edge column separated from dominant lines by a persistent vertical shadow",
+      "text": "nd of",
+      "bbox": [
+        0,
+        1004,
+        43,
+        1033
+      ]
+    },
+    {
+      "id": "l49",
+      "category": "adjacent_page",
+      "reason": "clipped edge column separated from dominant lines by a persistent vertical shadow",
+      "text": "the",
+      "bbox": [
+        0,
+        1023,
+        46,
+        1057
+      ]
+    },
+    {
+      "id": "l53",
+      "category": "adjacent_page",
+      "reason": "clipped edge column separated from dominant lines by a persistent vertical shadow",
+      "text": "pera-",
+      "bbox": [
+        0,
+        1069,
+        41,
+        1094
+      ]
+    },
+    {
+      "id": "l56",
+      "category": "adjacent_page",
+      "reason": "clipped edge column separated from dominant lines by a persistent vertical shadow",
+      "text": "re or",
+      "bbox": [
+        0,
+        1087,
+        41,
+        1115
+      ]
+    },
+    {
+      "id": "l82",
+      "category": "adjacent_page",
+      "reason": "clipped edge column separated from dominant lines by a persistent vertical shadow",
+      "text": "lefs",
+      "bbox": [
+        2,
+        1106,
+        40,
+        1134
+      ]
+    }
+  ],
+  "duplicate_of": null,
+  "review": true,
+  "review_required": true,
+  "review_reason": "Unverified extraction",
+  "order_verified": false,
+  "unresolved": {
+    "unread_lines": [],
+    "unordered_blocks": [],
+    "figures": [],
+    "symbols": [],
+    "generated_count": 0,
+    "asset_issues": []
+  },
+  "warnings": [],
+  "errors": []
+}

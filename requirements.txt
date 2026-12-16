@@ -1,0 +1,11 @@
+# Python 3.12. The Colab bootstrap chooses the CPU or CUDA wheel separately.
+paddleocr==3.3.2
+paddlex[ocr]==3.3.13
+numpy==1.26.4
+opencv-contrib-python==4.10.0.84
+pydantic==2.11.9
+pillow==11.3.0
+psutil==7.0.0
+rapidfuzz==3.14.3
+requests==2.34.2
+huggingface-hub==2.7.0

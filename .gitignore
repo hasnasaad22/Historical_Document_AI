@@ -1,0 +1,11 @@
+.venv*/
+.uvcache/
+.ruff_cache/
+__pycache__/
+*.log
+*.pyc
+.local/
+data_sample/
+runs/
+.paddlex/
+*.zip

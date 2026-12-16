@@ -1,0 +1,12 @@
+# Reproducible local intermediates for the two-page comparison.
+.windows.lock
+cache/
+logs/
+outputs/preprocessed/
+outputs/layout/*.png
+outputs/visualizations/*.png
+!outputs/visualizations/*_l[0-9]*.png
+!outputs/visualizations/*_figures.png
+!outputs/visualizations/*_catalog.png
+reports/environment_report.json
+!DATA_ENGINEERING_HANDOVER.zip
